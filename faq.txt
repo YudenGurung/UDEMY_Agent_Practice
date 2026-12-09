@@ -1,0 +1,71 @@
+Q: What types of tiles are available?
+A: Common categories are ceramic tiles, vitrified (porcelain-type) tiles, and outdoor/parking tiles. They are used as floor tiles, wall tiles, and for special areas like kitchens, bathrooms, balconies and driveways.
+
+Q: What is the difference between ceramic and vitrified tiles?
+A: Ceramic tiles are generally lighter and more affordable, and are well suited to walls and low-traffic floors. Vitrified tiles are denser, absorb very little water, and are stronger, so they suit high-traffic floors, living areas and commercial spaces.
+
+Q: Which tiles are best for bathrooms and wet areas?
+A: Choose anti-skid (matt or textured) tiles for bathroom floors to reduce slipping, and glazed wall tiles for bathroom walls. Low water absorption is important in wet areas.
+
+Q: Which tiles are best for kitchens?
+A: Durable, stain-resistant floor tiles with an easy-to-clean surface work well. Glossy or glazed wall tiles behind the stove are easy to wipe clean.
+
+Q: Which tiles are suitable for outdoors, balconies and parking areas?
+A: Use outdoor-rated, anti-skid tiles with a rough or textured surface and good strength. Do not use polished glossy tiles outdoors, as they can become slippery when wet.
+
+Q: What tile sizes are available?
+A: Tiles come in many sizes, from small wall tiles to large-format floor tiles. Please contact our sales team or visit a showroom for the sizes currently in stock. [FILL IN: your actual popular sizes]
+
+Q: What is the difference between glossy, matt and polished finishes?
+A: Glossy tiles are shiny and reflect light, which makes rooms look brighter. Matt tiles have a non-reflective surface and are less slippery. Polished tiles are very smooth and shiny and best used indoors in dry areas.
+
+Q: How much extra tile should I order for my project?
+A: It is usual to order about 5 to 10 percent extra to cover cutting, breakage and future repairs. Order a little more for diagonal layouts or complex patterns.
+
+Q: How do I calculate how many tiles I need?
+A: Measure the length and width of the room to get the area, then divide by the area of one tile and add the 5 to 10 percent extra. Our sales team can also calculate this for you if you share your room measurements.
+
+Q: What is a batch or shade number and why does it matter?
+A: Tiles are produced in batches, and shade can differ slightly between batches. Buy all the tiles for one area at the same time and check that the batch numbers match.
+
+Q: How do I clean everyday tile floors?
+A: Sweep or vacuum first, then mop with clean water and a mild detergent or pH-neutral tile cleaner. Wipe dry if possible, especially on glossy tiles, to avoid streaks.
+
+Q: How do I clean glossy or polished tiles?
+A: Use a soft mop or microfibre cloth with mild detergent. Avoid abrasive powders, steel wool and harsh acids, which can scratch or dull the surface.
+
+Q: How do I remove stains from tiles?
+A: Clean spills quickly. For stubborn stains use a cleaner suitable for tiles and follow its instructions. Avoid strong acids on glazed tiles and always test on a small hidden area first.
+
+Q: How do I clean grout lines?
+A: Scrub with a soft brush and a mild detergent or a paste of baking soda and water. Sealing the grout after it cures helps it resist stains and moisture.
+
+Q: What adhesive should I use to fix tiles?
+A: Use a tile adhesive suited to the tile type and size. Vitrified and large-format tiles generally need a polymer-modified adhesive rather than plain cement mortar. Follow the adhesive manufacturer's instructions and ask your tile fitter for advice.
+
+Q: How wide should the grout gap be?
+A: It depends on the tile size and design, but a thin, even gap using spacers is typical. Large and rectified tiles can be laid with narrower gaps. Your tile fitter can advise for your project.
+
+Q: Can I lay new tiles over old tiles?
+A: Sometimes, if the old tiles are firmly bonded, level and clean. Loose, hollow-sounding or damaged tiles should be removed first. Ask a qualified fitter to inspect the surface.
+
+Q: How long should I wait before walking on newly laid tiles?
+A: Allow the adhesive to cure as per its instructions, usually at least 24 hours before light foot traffic. Wait longer before placing heavy furniture. Follow the adhesive manufacturer's guidance.
+
+Q: Can I see samples before buying?
+A: Please visit a showroom or contact our sales team to see samples. Tile colours can look different on screens and under different lighting, so viewing in person is recommended. [FILL IN: your sample policy]
+
+Q: Where are your showrooms and dealers located?
+A: [FILL IN: showroom and dealer locations, addresses, opening hours]
+
+Q: Do you deliver tiles?
+A: [FILL IN: delivery areas, charges and delivery times]
+
+Q: Is there a warranty on your tiles?
+A: [FILL IN: warranty terms, or delete this entry if you do not want the bot to answer it]
+
+Q: How can I get a price or quotation?
+A: Prices depend on the product, size and quantity. Please share your email address and the tiles or area you need, and our sales team will contact you with a quotation.
+
+Q: How can I contact the sales team?
+A: [FILL IN: phone number, email, social media pages]
